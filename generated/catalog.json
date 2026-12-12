@@ -164346,27 +164346,34 @@
         "fork": false,
         "private": false,
         "createdAt": "2026-08-14T10:21:51Z",
-        "pushedAt": "2026-12-12T14:06:22Z",
+        "pushedAt": "2026-12-12T16:05:55Z",
         "defaultBranch": "main"
       },
       "trend": {
         "stars": 3,
         "exact": true,
-        "since": "2026-11-12T14:07:20.683Z"
+        "since": "2026-11-12T16:06:38.524Z"
       },
       "starHistory": {
         "from": "2026-11-11",
         "stars": [5,5,5,5,5,7,7,7,7,7,7,7,7,7,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8]
       },
       "release": {
-        "tag": "site@2026.12.22",
-        "publishedAt": "2026-12-12T14:06:30Z",
-        "url": "https://github.com/FerrLabs/LFSX/releases/tag/site%402026.12.22",
+        "tag": "site@2026.12.23",
+        "publishedAt": "2026-12-12T16:06:04Z",
+        "url": "https://github.com/FerrLabs/LFSX/releases/tag/site%402026.12.23",
         "source": "release",
         "signed": true,
-        "tagOid": "d15f40b22bd81b92139d7491b899c674511d1741"
+        "tagOid": "5b50bf3b632fd04e4486c924e5ddea973752aea7"
       },
       "releases": [
+        {
+          "tag": "site@2026.12.23",
+          "name": "fix(deps): update dependency @ferrlabs/ui-ng to ^2.1.2 (#995)",
+          "publishedAt": "2026-12-12T16:06:04Z",
+          "url": "https://github.com/FerrLabs/LFSX/releases/tag/site%402026.12.23",
+          "prerelease": false
+        },
         {
           "tag": "site@2026.12.22",
           "name": "fix(deps): update ferrlabs npm packages (#994)",
@@ -164393,13 +164400,6 @@
           "name": "fix(deps): update ferrlabs npm packages (#991)",
           "publishedAt": "2026-12-11T22:25:06Z",
           "url": "https://github.com/FerrLabs/LFSX/releases/tag/site%402026.12.19",
-          "prerelease": false
-        },
-        {
-          "tag": "site@2026.12.18",
-          "name": "fix(deps): update dependency @ferrlabs/ui-ng to ^1.77.0 (#990)",
-          "publishedAt": "2026-12-11T16:28:04Z",
-          "url": "https://github.com/FerrLabs/LFSX/releases/tag/site%402026.12.18",
           "prerelease": false
         }
       ],

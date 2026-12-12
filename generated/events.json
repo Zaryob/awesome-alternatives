@@ -10693,7 +10693,6 @@
   {"type":"released","slug":"wapiti","at":"2026-12-08T09:34:02.066Z","commit":"4933ea137195a534372d2ab301d0c711e7d64e0e","from":"3.3.5","to":"3.3.6"},
   {"type":"released","slug":"windmill","at":"2026-12-08T09:34:02.066Z","commit":"4933ea137195a534372d2ab301d0c711e7d64e0e","from":"v1.904.0","to":"v1.904.1"},
   {"type":"released","slug":"stashden","at":"2026-12-08T10:14:25.500Z","commit":"0600dcb0b51dc3c7a1d8874acebdcc71daf411d4","from":"v0.62.14","to":"v0.62.15"},
-  {"type":"released","slug":"lfsx","at":"2026-12-08T12:07:36.291Z","commit":"fef99b973ce92ff4c29919169c3a1b4f902f7510","from":"site@2026.12.12","to":"site@2026.12.13"},
   {"type":"released","slug":"lfsx","at":"2026-12-08T14:08:55.902Z","commit":"750870fc7ee464d98231d3c4594114812376dc7d","from":"site@2026.12.13","to":"site@2026.12.14"},
   {"type":"added","slug":"knovum","at":"2026-12-08T17:06:03.469Z","commit":"4ccfd9e783c6ae199a4cabdcaecea0818064bf5b"},
   {"type":"renamed","slug":"armory","at":"2026-12-08T17:15:58.774Z","commit":"1c33075e7541e8b02e34fb246c848f0bb273f1b0","from":"armory3d/armory","to":"armory3d/armory_legacy"},
@@ -11411,5 +11410,6 @@
   {"type":"released","slug":"zwave-js-ui","at":"2026-12-12T05:17:47.394Z","commit":null,"from":"v11.27.3","to":"v11.28.0"},
   {"type":"released","slug":"stashden","at":"2026-12-12T09:57:51.029Z","commit":null,"from":"v0.63.1","to":"v0.63.2"},
   {"type":"released","slug":"lfsx","at":"2026-12-12T12:07:39.532Z","commit":null,"from":"site@2026.12.20","to":"site@2026.12.21"},
-  {"type":"released","slug":"lfsx","at":"2026-12-12T14:07:45.878Z","commit":null,"from":"site@2026.12.21","to":"site@2026.12.22"}
+  {"type":"released","slug":"lfsx","at":"2026-12-12T14:07:45.878Z","commit":null,"from":"site@2026.12.21","to":"site@2026.12.22"},
+  {"type":"released","slug":"lfsx","at":"2026-12-12T16:07:11.351Z","commit":null,"from":"site@2026.12.22","to":"site@2026.12.23"}
 ]
