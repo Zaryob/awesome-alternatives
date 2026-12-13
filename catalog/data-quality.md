@@ -8,6 +8,6 @@ Declare tests on datasets and check them in pipelines.
 | [Pandera](https://github.com/unionai-oss/pandera) | Python | MIT | [v0.36.0](https://github.com/unionai-oss/pandera/releases/tag/v0.36.0) signed | 4561 | Great Expectations (partial) |
 | [Deequ](https://github.com/awslabs/deequ) | Scala | Apache-2.0 | [2.1.0](https://github.com/awslabs/deequ/releases/tag/2.1.0) signed | 3668 | Great Expectations (partial) |
 | [Soda Core](https://github.com/sodadata/soda-core) | Python | Other | [v4.34.0](https://github.com/sodadata/soda-core/releases/tag/v4.34.0) | 2470 | Great Expectations (full), Monte Carlo (partial) |
-| [Elementary](https://github.com/elementary-data/elementary) | HTML | Apache-2.0 | [v0.26.2](https://github.com/elementary-data/elementary/releases/tag/v0.26.2) signed | 2446 | Monte Carlo (partial) |
+| [Elementary](https://github.com/elementary-data/elementary) | HTML | Apache-2.0 | [v0.26.2](https://github.com/elementary-data/elementary/releases/tag/v0.26.2) signed | 2447 | Monte Carlo (partial) |
 
 [All categories](../README.md#catalog)
