@@ -4,13 +4,13 @@ Build internal apps and admin panels on top of databases and APIs.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [ToolJet](https://github.com/ToolJet/ToolJet) | HTML | AGPL-3.0 | [v4.0.13-lts](https://github.com/ToolJet/ToolJet/releases/tag/v4.0.13-lts) signed | 41386 | Retool (full) |
-| [Appsmith](https://github.com/appsmithorg/appsmith) | TypeScript | Apache-2.0 | [v2.8.1](https://github.com/appsmithorg/appsmith/releases/tag/v2.8.1) signed | 41374 | Retool (full) |
-| [Refine](https://github.com/refinedev/refine) | TypeScript | MIT | [@refinedev/core@5.0.12](https://github.com/refinedev/refine/releases/tag/%40refinedev/core%405.0.12) | 36137 | Retool (partial) |
+| [ToolJet](https://github.com/ToolJet/ToolJet) | HTML | AGPL-3.0 | [v4.0.13-lts](https://github.com/ToolJet/ToolJet/releases/tag/v4.0.13-lts) signed | 41383 | Retool (full) |
+| [Appsmith](https://github.com/appsmithorg/appsmith) | TypeScript | Apache-2.0 | [v2.8.1](https://github.com/appsmithorg/appsmith/releases/tag/v2.8.1) signed | 41373 | Retool (full) |
+| [Refine](https://github.com/refinedev/refine) | TypeScript | MIT | [@refinedev/core@5.0.12](https://github.com/refinedev/refine/releases/tag/%40refinedev/core%405.0.12) | 36140 | Retool (partial) |
 | [Budibase](https://github.com/Budibase/budibase) | TypeScript | Other | [v4.5.0](https://github.com/Budibase/budibase/releases/tag/v4.5.0) | 28471 | Retool (full) |
-| [react-admin](https://github.com/marmelab/react-admin) | TypeScript | MIT | [v5.15.8](https://github.com/marmelab/react-admin/releases/tag/v5.15.8) | 27023 | Retool (partial) |
-| [NocoBase](https://github.com/nocobase/nocobase) | TypeScript | Other | [v2.2.53](https://github.com/nocobase/nocobase/releases/tag/v2.2.53) | 25255 | Retool (partial) |
-| [ILLA Builder](https://github.com/illacloud/illa-builder) | TypeScript | Apache-2.0 | [illa-builder@4.8.5](https://github.com/illacloud/illa-builder/releases/tag/illa-builder%404.8.5) | 12368 | Retool (full) |
+| [react-admin](https://github.com/marmelab/react-admin) | TypeScript | MIT | [v5.15.8](https://github.com/marmelab/react-admin/releases/tag/v5.15.8) | 27024 | Retool (partial) |
+| [NocoBase](https://github.com/nocobase/nocobase) | TypeScript | Other | [v2.2.53](https://github.com/nocobase/nocobase/releases/tag/v2.2.53) | 25267 | Retool (partial) |
+| [ILLA Builder](https://github.com/illacloud/illa-builder) | TypeScript | Apache-2.0 | [illa-builder@4.8.5](https://github.com/illacloud/illa-builder/releases/tag/illa-builder%404.8.5) | 12370 | Retool (full) |
 | [Saltcorn](https://github.com/saltcorn/saltcorn) | JavaScript | MIT | [v1.6.4](https://github.com/saltcorn/saltcorn/releases/tag/v1.6.4) | 2099 | Retool (partial) |
 | [Lowcoder](https://github.com/lowcoder-org/lowcoder) | HTML | AGPL-3.0 | [2.7.6](https://github.com/lowcoder-org/lowcoder/releases/tag/2.7.6) signed | 1626 | Retool (full) |
 
