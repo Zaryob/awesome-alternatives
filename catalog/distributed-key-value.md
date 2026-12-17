@@ -4,8 +4,8 @@ Replicated, transactional key-value stores that run as a cluster.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [etcd](https://github.com/etcd-io/etcd) | Go | Apache-2.0 | [v3.7.5](https://github.com/etcd-io/etcd/releases/tag/v3.7.5) signed | 52743 | Consul (partial) |
-| [TiKV](https://github.com/tikv/tikv) | Rust | Apache-2.0 | [v7.5.8](https://github.com/tikv/tikv/releases/tag/v7.5.8) signed | 17010 | FoundationDB (partial) |
+| [etcd](https://github.com/etcd-io/etcd) | Go | Apache-2.0 | [v3.7.5](https://github.com/etcd-io/etcd/releases/tag/v3.7.5) signed | 52745 | Consul (partial) |
+| [TiKV](https://github.com/tikv/tikv) | Rust | Apache-2.0 | [v7.5.8](https://github.com/tikv/tikv/releases/tag/v7.5.8) signed | 17009 | FoundationDB (partial) |
 | [FoundationDB](https://github.com/apple/foundationdb) | C++ | Apache-2.0 | [7.4.8](https://github.com/apple/foundationdb/releases/tag/7.4.8) signed | 16934 | TiKV (partial) |
 | [Apache ZooKeeper](https://github.com/apache/zookeeper) | Java | Apache-2.0 | [release-3.10.0](https://github.com/apache/zookeeper/releases/tag/release-3.10.0) | 12852 | none |
 

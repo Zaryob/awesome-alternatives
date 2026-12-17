@@ -4,8 +4,8 @@ Filter lists interactively in a terminal, for files, anything piped in and the s
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [fzf](https://github.com/junegunn/fzf) | Go | MIT | [v0.76.0](https://github.com/junegunn/fzf/releases/tag/v0.76.0) signed | 84926 | peco (full), skim (full) |
-| [atuin](https://github.com/atuinsh/atuin) | Rust | MIT | [v18.28.0](https://github.com/atuinsh/atuin/releases/tag/v18.28.0) | 32995 | mcfly (full) |
+| [fzf](https://github.com/junegunn/fzf) | Go | MIT | [v0.76.0](https://github.com/junegunn/fzf/releases/tag/v0.76.0) signed | 84928 | peco (full), skim (full) |
+| [atuin](https://github.com/atuinsh/atuin) | Rust | MIT | [v18.28.0](https://github.com/atuinsh/atuin/releases/tag/v18.28.0) | 32999 | mcfly (full) |
 | [telescope.nvim](https://github.com/nvim-telescope/telescope.nvim) | Lua | MIT | [v0.2.1](https://github.com/nvim-telescope/telescope.nvim/releases/tag/v0.2.1) | 19966 | fzf (partial) |
 | [peco](https://github.com/peco/peco) | Go | MIT | [v0.6.0](https://github.com/peco/peco/releases/tag/v0.6.0) | 7918 | fzf (partial) |
 | [mcfly](https://github.com/cantino/mcfly) | Rust | MIT | [v0.9.4](https://github.com/cantino/mcfly/releases/tag/v0.9.4) | 7842 | atuin (partial) |

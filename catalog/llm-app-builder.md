@@ -4,13 +4,13 @@ Build chatbots, agents and RAG workflows in a visual editor and serve them behin
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Dify](https://github.com/langgenius/dify) | Python | Other | [1.21.0](https://github.com/langgenius/dify/releases/tag/1.21.0) signed | 163192 | Microsoft Copilot Studio (partial) |
-| [Langflow](https://github.com/langflow-ai/langflow) | Python | MIT | [v1.14.1](https://github.com/langflow-ai/langflow/releases/tag/v1.14.1) signed | 157342 | Microsoft Copilot Studio (partial) |
-| [Sim](https://github.com/simstudioai/sim) | TypeScript | Apache-2.0 | [v0.9.81](https://github.com/simstudioai/sim/releases/tag/v0.9.81) signed | 30325 | Microsoft Copilot Studio (partial) |
-| [FastGPT](https://github.com/labring/FastGPT) | TypeScript | Other | [v4.18.3](https://github.com/labring/FastGPT/releases/tag/v4.18.3) signed | 30215 | Microsoft Copilot Studio (partial) |
-| [MaxKB](https://github.com/1Panel-dev/MaxKB) | Python | GPL-3.0 | [v3.0.0](https://github.com/1Panel-dev/MaxKB/releases/tag/v3.0.0) signed | 23405 | Microsoft Copilot Studio (partial) |
-| [Coze Studio](https://github.com/coze-dev/coze-studio) | TypeScript | Apache-2.0 | [v0.5.1](https://github.com/coze-dev/coze-studio/releases/tag/v0.5.1) signed | 21853 | Microsoft Copilot Studio (partial) |
-| [BISHENG](https://github.com/dataelement/bisheng) | Python | Apache-2.0 | [v3.1.0](https://github.com/dataelement/bisheng/releases/tag/v3.1.0) | 12644 | Microsoft Copilot Studio (partial) |
+| [Dify](https://github.com/langgenius/dify) | Python | Other | [1.21.0](https://github.com/langgenius/dify/releases/tag/1.21.0) signed | 163213 | Microsoft Copilot Studio (partial) |
+| [Langflow](https://github.com/langflow-ai/langflow) | Python | MIT | [v1.14.1](https://github.com/langflow-ai/langflow/releases/tag/v1.14.1) signed | 157343 | Microsoft Copilot Studio (partial) |
+| [Sim](https://github.com/simstudioai/sim) | TypeScript | Apache-2.0 | [v0.9.82](https://github.com/simstudioai/sim/releases/tag/v0.9.82) signed | 30325 | Microsoft Copilot Studio (partial) |
+| [FastGPT](https://github.com/labring/FastGPT) | TypeScript | Other | [v4.18.3](https://github.com/labring/FastGPT/releases/tag/v4.18.3) signed | 30218 | Microsoft Copilot Studio (partial) |
+| [MaxKB](https://github.com/1Panel-dev/MaxKB) | Python | GPL-3.0 | [v3.0.0](https://github.com/1Panel-dev/MaxKB/releases/tag/v3.0.0) signed | 23410 | Microsoft Copilot Studio (partial) |
+| [Coze Studio](https://github.com/coze-dev/coze-studio) | TypeScript | Apache-2.0 | [v0.5.1](https://github.com/coze-dev/coze-studio/releases/tag/v0.5.1) signed | 21855 | Microsoft Copilot Studio (partial) |
+| [BISHENG](https://github.com/dataelement/bisheng) | Python | Apache-2.0 | [v3.1.0](https://github.com/dataelement/bisheng/releases/tag/v3.1.0) | 12646 | Microsoft Copilot Studio (partial) |
 | [Rivet](https://github.com/Ironclad/rivet) | TypeScript | MIT | [app-v1.11.3](https://github.com/Ironclad/rivet/releases/tag/app-v1.11.3) | 4746 | Langflow (partial) |
 
 [All categories](../README.md#catalog)

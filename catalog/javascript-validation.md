@@ -4,8 +4,8 @@ Declare schemas and validate data against them at runtime.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Zod](https://github.com/colinhacks/zod) | TypeScript | MIT | [v4.6.7](https://github.com/colinhacks/zod/releases/tag/v4.6.7) signed | 44574 | Yup (full), Joi (full) |
-| [Yup](https://github.com/jquense/yup) | TypeScript | MIT | [v1.0.0](https://github.com/jquense/yup/releases/tag/v1.0.0) | 23650 | Joi (full), Zod (full) |
+| [Zod](https://github.com/colinhacks/zod) | TypeScript | MIT | [v4.6.7](https://github.com/colinhacks/zod/releases/tag/v4.6.7) signed | 44576 | Yup (full), Joi (full) |
+| [Yup](https://github.com/jquense/yup) | TypeScript | MIT | [v1.0.0](https://github.com/jquense/yup/releases/tag/v1.0.0) | 23649 | Joi (full), Zod (full) |
 | [Joi](https://github.com/hapijs/joi) | JavaScript | Other | [v18.3.2](https://github.com/hapijs/joi/releases/tag/v18.3.2) | 21162 | Yup (full), Zod (full) |
 | [Ajv](https://github.com/ajv-validator/ajv) | TypeScript | MIT | [v8.20.0](https://github.com/ajv-validator/ajv/releases/tag/v8.20.0) signed | 14901 | Joi (partial), Zod (partial) |
 | [class-validator](https://github.com/typestack/class-validator) | TypeScript | MIT | [v0.15.1](https://github.com/typestack/class-validator/releases/tag/v0.15.1) signed | 11857 | Joi (partial) |

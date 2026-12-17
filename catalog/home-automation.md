@@ -4,13 +4,13 @@ Control and automate smart home devices locally.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Home Assistant](https://github.com/home-assistant/core) | Python | Apache-2.0 | [2026.12.2](https://github.com/home-assistant/core/releases/tag/2026.12.2) signed | 92938 | SmartThings (full), Homey (full) |
+| [Home Assistant](https://github.com/home-assistant/core) | Python | Apache-2.0 | [2026.12.2](https://github.com/home-assistant/core/releases/tag/2026.12.2) signed | 92950 | SmartThings (full), Homey (full) |
 | [Homebridge](https://github.com/homebridge/homebridge) | TypeScript | Apache-2.0 | [v2.5.1](https://github.com/homebridge/homebridge/releases/tag/v2.5.1) | 25595 | none |
-| [Tasmota](https://github.com/arendst/Tasmota) | C | GPL-3.0 | [v16.0.0](https://github.com/arendst/Tasmota/releases/tag/v16.0.0) | 25084 | none |
-| [WLED](https://github.com/wled/WLED) | C++ | EUPL-1.2 | [v16.0.1](https://github.com/wled/WLED/releases/tag/v16.0.1) | 19252 | none |
-| [Zigbee2MQTT](https://github.com/Koenkk/zigbee2mqtt) | TypeScript | GPL-3.0 | [2.14.4](https://github.com/Koenkk/zigbee2mqtt/releases/tag/2.14.4) signed | 15932 | SmartThings (partial) |
-| [ESPHome](https://github.com/esphome/esphome) | C++ | Other | [2026.12.1](https://github.com/esphome/esphome/releases/tag/2026.12.1) signed | 12298 | none |
-| [evcc](https://github.com/evcc-io/evcc) | Go | MIT | [0.321.0](https://github.com/evcc-io/evcc/releases/tag/0.321.0) signed | 7741 | none |
+| [Tasmota](https://github.com/arendst/Tasmota) | C | GPL-3.0 | [v16.0.0](https://github.com/arendst/Tasmota/releases/tag/v16.0.0) | 25085 | none |
+| [WLED](https://github.com/wled/WLED) | C++ | EUPL-1.2 | [v16.0.1](https://github.com/wled/WLED/releases/tag/v16.0.1) | 19254 | none |
+| [Zigbee2MQTT](https://github.com/Koenkk/zigbee2mqtt) | TypeScript | GPL-3.0 | [2.14.4](https://github.com/Koenkk/zigbee2mqtt/releases/tag/2.14.4) signed | 15933 | SmartThings (partial) |
+| [ESPHome](https://github.com/esphome/esphome) | C++ | Other | [2026.12.1](https://github.com/esphome/esphome/releases/tag/2026.12.1) signed | 12299 | none |
+| [evcc](https://github.com/evcc-io/evcc) | Go | MIT | [0.321.0](https://github.com/evcc-io/evcc/releases/tag/0.321.0) signed | 7742 | none |
 | [OpenMQTTGateway](https://github.com/1technophile/OpenMQTTGateway) | C++ | GPL-3.0 | [v1.9.1](https://github.com/1technophile/OpenMQTTGateway/releases/tag/v1.9.1) signed | 4137 | none |
 | [Domoticz](https://github.com/domoticz/domoticz) | C++ | GPL-3.0 | [2026.4](https://github.com/domoticz/domoticz/releases/tag/2026.4) signed | 3858 | SmartThings (partial), Homey (partial) |
 | [Gladys Assistant](https://github.com/GladysAssistant/Gladys) | JavaScript | Apache-2.0 | [v5.3.7](https://github.com/GladysAssistant/Gladys/releases/tag/v5.3.7) | 3299 | SmartThings (full), Homey (partial) |

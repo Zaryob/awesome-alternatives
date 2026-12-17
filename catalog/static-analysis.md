@@ -4,11 +4,11 @@ Inspect source code for bugs, code smells and security issues, and track the fin
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Semgrep](https://github.com/semgrep/semgrep) | C | LGPL-2.1 | [v1.189.0](https://github.com/semgrep/semgrep/releases/tag/v1.189.0) | 18366 | SonarQube Cloud (partial) |
+| [Semgrep](https://github.com/semgrep/semgrep) | C | LGPL-2.1 | [v1.189.0](https://github.com/semgrep/semgrep/releases/tag/v1.189.0) | 18369 | SonarQube Cloud (partial) |
 | [SonarQube Community Build](https://github.com/SonarSource/sonarqube) | Java | LGPL-3.0 | [26.12.0.136340](https://github.com/SonarSource/sonarqube/releases/tag/26.12.0.136340) | 11271 | SonarQube Cloud (partial) |
-| [gosec](https://github.com/securego/gosec) | Go | Apache-2.0 | [v2.30.0](https://github.com/securego/gosec/releases/tag/v2.30.0) | 9043 | Snyk (partial), SonarQube Cloud (partial) |
-| [Bandit](https://github.com/PyCQA/bandit) | Python | Apache-2.0 | [1.9.4](https://github.com/PyCQA/bandit/releases/tag/1.9.4) signed | 8433 | Snyk (partial), SonarQube Cloud (partial) |
-| [Brakeman](https://github.com/presidentbeef/brakeman) | Ruby | Other | [v8.1.1](https://github.com/presidentbeef/brakeman/releases/tag/v8.1.1) | 7300 | Snyk (partial) |
+| [gosec](https://github.com/securego/gosec) | Go | Apache-2.0 | [v2.30.0](https://github.com/securego/gosec/releases/tag/v2.30.0) | 9044 | Snyk (partial), SonarQube Cloud (partial) |
+| [Bandit](https://github.com/PyCQA/bandit) | Python | Apache-2.0 | [1.9.4](https://github.com/PyCQA/bandit/releases/tag/1.9.4) signed | 8434 | Snyk (partial), SonarQube Cloud (partial) |
+| [Brakeman](https://github.com/presidentbeef/brakeman) | Ruby | Other | [v8.1.1](https://github.com/presidentbeef/brakeman/releases/tag/v8.1.1) | 7301 | Snyk (partial) |
 | [Cppcheck](https://github.com/cppcheck-opensource/cppcheck) | C++ | GPL-3.0 | [2.23.0](https://github.com/cppcheck-opensource/cppcheck/releases/tag/2.23.0) | 6822 | SonarQube Cloud (partial) |
 | [Opengrep](https://github.com/opengrep/opengrep) | OCaml | LGPL-2.1 | [v2.2.0](https://github.com/opengrep/opengrep/releases/tag/v2.2.0) signed | 3525 | Semgrep (drop-in) |
 | [Bearer](https://github.com/Bearer/bearer) | Go | Other | [v2.1.3](https://github.com/Bearer/bearer/releases/tag/v2.1.3) signed | 2815 | Snyk (partial) |

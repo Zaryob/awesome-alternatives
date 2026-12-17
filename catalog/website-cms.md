@@ -4,14 +4,14 @@ Run a website from a web back office, with pages, menus, themes and plugins.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [WordPress](https://github.com/WordPress/WordPress) | PHP | Other | [7.2](https://github.com/WordPress/WordPress/releases/tag/7.2) | 21586 | Squarespace (partial), Wix (partial) |
+| [WordPress](https://github.com/WordPress/WordPress) | PHP | Other | [7.2](https://github.com/WordPress/WordPress/releases/tag/7.2) | 21587 | Squarespace (partial), Wix (partial) |
 | [Grav](https://github.com/getgrav/grav) | PHP | MIT | [2.2.46](https://github.com/getgrav/grav/releases/tag/2.2.46) signed | 15744 | Squarespace (partial) |
 | [October CMS](https://github.com/octobercms/october) | PHP | Other | [v4.4.0](https://github.com/octobercms/october/releases/tag/v4.4.0) | 11148 | WordPress (partial) |
 | [django CMS](https://github.com/django-cms/django-cms) | Python | Other | [5.1.3](https://github.com/django-cms/django-cms/releases/tag/5.1.3) signed | 10682 | Wagtail (partial) |
-| [Orchard Core](https://github.com/OrchardCMS/OrchardCore) | C# | BSD-3-Clause | [v3.0.1](https://github.com/OrchardCMS/OrchardCore/releases/tag/v3.0.1) signed | 8242 | Contentful (partial) |
+| [Orchard Core](https://github.com/OrchardCMS/OrchardCore) | C# | BSD-3-Clause | [v3.0.1](https://github.com/OrchardCMS/OrchardCore/releases/tag/v3.0.1) signed | 8243 | Contentful (partial) |
 | [Umbraco](https://github.com/umbraco/Umbraco-CMS) | C# | MIT | [release-19.0.0](https://github.com/umbraco/Umbraco-CMS/releases/tag/release-19.0.0) signed | 5315 | Contentful (partial) |
 | [Joomla](https://github.com/joomla/joomla-cms) | PHP | GPL-2.0 | [6.2.2](https://github.com/joomla/joomla-cms/releases/tag/6.2.2) signed | 5180 | Wix (partial), Squarespace (partial) |
-| [Statamic](https://github.com/statamic/cms) | PHP | Other | [v6.44.3](https://github.com/statamic/cms/releases/tag/v6.44.3) | 4932 | Contentful (partial) |
+| [Statamic](https://github.com/statamic/cms) | PHP | Other | [v6.44.3](https://github.com/statamic/cms/releases/tag/v6.44.3) | 4933 | Contentful (partial) |
 | [Drupal](https://github.com/drupal/drupal) | PHP | none | [12.0.1](https://github.com/drupal/drupal/releases/tag/12.0.1) | 4302 | WordPress (partial) |
 | [Craft CMS](https://github.com/craftcms/cms) | PHP | Other | [5.12.6](https://github.com/craftcms/cms/releases/tag/5.12.6) | 3633 | Contentful (partial) |
 | [Microweber](https://github.com/microweber/microweber) | HTML | MIT | [v2.0.21](https://github.com/microweber/microweber/releases/tag/v2.0.21) | 3448 | Wix (partial), Squarespace (partial) |

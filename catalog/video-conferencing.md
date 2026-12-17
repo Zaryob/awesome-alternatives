@@ -6,7 +6,7 @@ Video meetings in the browser or an app.
 |---|---|---|---|---:|---|
 | [Jitsi Meet](https://github.com/jitsi/jitsi-meet) | TypeScript | Apache-2.0 | [stable/jitsi-meet_11509](https://github.com/jitsi/jitsi-meet/releases/tag/stable/jitsi-meet_11509) | 30440 | Zoom (full), Microsoft Teams (partial) |
 | [BigBlueButton](https://github.com/bigbluebutton/bigbluebutton) | TypeScript | LGPL-3.0 | [v4.0.8](https://github.com/bigbluebutton/bigbluebutton/releases/tag/v4.0.8) signed | 9305 | Zoom (partial) |
-| [MiroTalk P2P](https://github.com/miroslavpejic85/mirotalk) | JavaScript | Other | none | 4889 | Zoom (partial) |
+| [MiroTalk P2P](https://github.com/miroslavpejic85/mirotalk) | JavaScript | Other | none | 4890 | Zoom (partial) |
 | [MiroTalk SFU](https://github.com/miroslavpejic85/mirotalksfu) | JavaScript | Other | none | 3182 | Zoom (partial) |
 | [La Suite Meet](https://github.com/suitenumerique/meet) | Python | MIT | [v1.40.0](https://github.com/suitenumerique/meet/releases/tag/v1.40.0) signed | 2541 | Zoom (full) |
 | [Nextcloud Talk](https://github.com/nextcloud/spreed) | JavaScript | AGPL-3.0 | [v25.0.9](https://github.com/nextcloud/spreed/releases/tag/v25.0.9) signed | 2242 | Zoom (partial), Microsoft Teams (partial) |

@@ -4,16 +4,16 @@ Record, edit and mix audio, and compose with DAWs, trackers, sequencers and soft
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Audacity](https://github.com/audacity/audacity) | C++ | Other | [Audacity-4.0.2](https://github.com/audacity/audacity/releases/tag/Audacity-4.0.2) | 19357 | Adobe Audition (partial) |
-| [Sonic Pi](https://github.com/sonic-pi-net/sonic-pi) | C++ | Other | [v5.0.0](https://github.com/sonic-pi-net/sonic-pi/releases/tag/v5.0.0) | 12337 | none |
-| [LMMS](https://github.com/LMMS/lmms) | C++ | GPL-2.0 | [v1.2.2](https://github.com/LMMS/lmms/releases/tag/v1.2.2) signed | 10837 | FL Studio (partial), Ableton Live (partial) |
-| [Mixxx](https://github.com/mixxxdj/mixxx) | C++ | Other | [2.5.6](https://github.com/mixxxdj/mixxx/releases/tag/2.5.6) signed | 7533 | Traktor Pro (full), Serato DJ (full) |
+| [Audacity](https://github.com/audacity/audacity) | C++ | Other | [Audacity-4.0.2](https://github.com/audacity/audacity/releases/tag/Audacity-4.0.2) | 19360 | Adobe Audition (partial) |
+| [Sonic Pi](https://github.com/sonic-pi-net/sonic-pi) | C++ | Other | [v5.0.0](https://github.com/sonic-pi-net/sonic-pi/releases/tag/v5.0.0) | 12338 | none |
+| [LMMS](https://github.com/LMMS/lmms) | C++ | GPL-2.0 | [v1.2.2](https://github.com/LMMS/lmms/releases/tag/v1.2.2) signed | 10839 | FL Studio (partial), Ableton Live (partial) |
+| [Mixxx](https://github.com/mixxxdj/mixxx) | C++ | Other | [2.5.6](https://github.com/mixxxdj/mixxx/releases/tag/2.5.6) signed | 7534 | Traktor Pro (full), Serato DJ (full) |
 | [Ardour](https://github.com/Ardour/ardour) | C++ | Other | [9.11](https://github.com/Ardour/ardour/releases/tag/9.11) | 5521 | none |
-| [Bespoke Synth](https://github.com/BespokeSynth/BespokeSynth) | C++ | GPL-3.0 | [v1.3.0](https://github.com/BespokeSynth/BespokeSynth/releases/tag/v1.3.0) signed | 4803 | Max/MSP (partial) |
+| [Bespoke Synth](https://github.com/BespokeSynth/BespokeSynth) | C++ | GPL-3.0 | [v1.3.0](https://github.com/BespokeSynth/BespokeSynth/releases/tag/v1.3.0) signed | 4804 | Max/MSP (partial) |
 | [Surge XT](https://github.com/surge-synthesizer/surge) | C | GPL-3.0 | [Nightly](https://github.com/surge-synthesizer/surge/releases/tag/Nightly) signed | 4229 | Serum (full) |
 | [Furnace](https://github.com/tildearrow/furnace) | C++ | Other | [v0.6.8.3](https://github.com/tildearrow/furnace/releases/tag/v0.6.8.3) | 3990 | DefleMask (full) |
-| [Dexed](https://github.com/asb2m10/dexed) | C++ | GPL-3.0 | [v1.1.1](https://github.com/asb2m10/dexed/releases/tag/v1.1.1) | 3715 | FM8 (partial) |
-| [Helio](https://github.com/helio-fm/helio-sequencer) | C++ | GPL-3.0 | [3.18](https://github.com/helio-fm/helio-sequencer/releases/tag/3.18) | 3609 | FL Studio (partial) |
+| [Dexed](https://github.com/asb2m10/dexed) | C++ | GPL-3.0 | [v1.1.1](https://github.com/asb2m10/dexed/releases/tag/v1.1.1) | 3716 | FM8 (partial) |
+| [Helio](https://github.com/helio-fm/helio-sequencer) | C++ | GPL-3.0 | [3.18](https://github.com/helio-fm/helio-sequencer/releases/tag/3.18) | 3610 | FL Studio (partial) |
 | [Cardinal](https://github.com/DISTRHO/Cardinal) | C++ | GPL-3.0 | [26.02](https://github.com/DISTRHO/Cardinal/releases/tag/26.02) signed | 3312 | none |
 | [openDAW](https://github.com/andremichelle/openDAW) | TypeScript | AGPL-3.0 | [yjs-server@1.0.37](https://github.com/andremichelle/openDAW/releases/tag/yjs-server%401.0.37) | 2570 | Ableton Live (partial), FL Studio (partial) |
 | [Carla](https://github.com/falkTX/Carla) | C++ | none | [v2.5.10](https://github.com/falkTX/Carla/releases/tag/v2.5.10) signed | 2223 | none |
