@@ -4,13 +4,13 @@ Server software for Minecraft: Java Edition, from forks of the Bukkit line to im
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Pumpkin](https://github.com/Pumpkin-MC/Pumpkin) | Rust | GPL-3.0 | [0.2.2+26.3-26.60](https://github.com/Pumpkin-MC/Pumpkin/releases/tag/0.2.2%2B26.3-26.60) | 13275 | Paper (partial) |
-| [Paper](https://github.com/PaperMC/Paper) | Java | Other | [26.3](https://github.com/PaperMC/Paper/releases/tag/26.3) signed | 12888 | none |
+| [Pumpkin](https://github.com/Pumpkin-MC/Pumpkin) | Rust | GPL-3.0 | [0.3.0+26.4-26.70](https://github.com/Pumpkin-MC/Pumpkin/releases/tag/0.3.0%2B26.4-26.70) signed | 13300 | Paper (partial) |
+| [Paper](https://github.com/PaperMC/Paper) | Java | Other | [26.3](https://github.com/PaperMC/Paper/releases/tag/26.3) signed | 12904 | none |
 | [Cuberite](https://github.com/cuberite/cuberite) | C++ | Other | [1.7EOL](https://github.com/cuberite/cuberite/releases/tag/1.7EOL) | 5466 | Paper (partial) |
-| [Folia](https://github.com/PaperMC/Folia) | Shell | GPL-3.0 | none | 4829 | Paper (partial) |
-| [Minestom](https://github.com/Minestom/Minestom) | Java | Apache-2.0 | [2026.12.08a-26.4](https://github.com/Minestom/Minestom/releases/tag/2026.12.08a-26.4) | 3334 | Paper (partial) |
-| [Purpur](https://github.com/PurpurMC/Purpur) | Java | MIT | [1.20.6](https://github.com/PurpurMC/Purpur/releases/tag/1.20.6) signed | 2446 | Paper (drop-in) |
-| [Glowstone](https://github.com/GlowstoneMC/Glowstone) | Java | Other | [2021.8.0](https://github.com/GlowstoneMC/Glowstone/releases/tag/2021.8.0) signed | 2018 | Paper (partial) |
-| [SteelMC](https://github.com/Steel-Foundation/SteelMC) | Rust | AGPL-3.0 | [v0.17.2+mc26.3](https://github.com/Steel-Foundation/SteelMC/releases/tag/v0.17.2%2Bmc26.3) signed | 1040 | Paper (partial) |
+| [Folia](https://github.com/PaperMC/Folia) | Shell | GPL-3.0 | none | 4831 | Paper (partial) |
+| [Minestom](https://github.com/Minestom/Minestom) | Java | Apache-2.0 | [2026.12.14a-26.4](https://github.com/Minestom/Minestom/releases/tag/2026.12.14a-26.4) signed | 3339 | Paper (partial) |
+| [Purpur](https://github.com/PurpurMC/Purpur) | Java | MIT | [1.20.6](https://github.com/PurpurMC/Purpur/releases/tag/1.20.6) signed | 2445 | Paper (drop-in) |
+| [Glowstone](https://github.com/GlowstoneMC/Glowstone) | Java | Other | [2021.8.0](https://github.com/GlowstoneMC/Glowstone/releases/tag/2021.8.0) signed | 2015 | Paper (partial) |
+| [SteelMC](https://github.com/Steel-Foundation/SteelMC) | Rust | AGPL-3.0 | [v0.17.2+mc26.3](https://github.com/Steel-Foundation/SteelMC/releases/tag/v0.17.2%2Bmc26.3) signed | 1042 | Paper (partial) |
 
 [All categories](../README.md#catalog)

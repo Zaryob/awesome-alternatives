@@ -4,14 +4,14 @@ Log workouts, activities and body measurements, and follow progress over time.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Workout.cool](https://github.com/Snouzy/workout-cool) | TypeScript | MIT | [v1.3.3](https://github.com/Snouzy/workout-cool/releases/tag/v1.3.3) signed | 8750 | Hevy (partial) |
-| [wger](https://github.com/wger-project/wger) | Python | AGPL-3.0 | [2.7](https://github.com/wger-project/wger/releases/tag/2.7) | 7400 | Hevy (partial), MyFitnessPal (partial) |
-| [SparkyFitness](https://github.com/CodeWithCJ/SparkyFitness) | TypeScript | Other | [v1.13.2](https://github.com/CodeWithCJ/SparkyFitness/releases/tag/v1.13.2) signed | 7177 | MyFitnessPal (full) |
-| [OpenNutriTracker](https://github.com/simonoppowa/OpenNutriTracker) | Dart | GPL-3.0 | [v2.7.0](https://github.com/simonoppowa/OpenNutriTracker/releases/tag/v2.7.0) signed | 3217 | MyFitnessPal (partial) |
-| [openScale](https://github.com/oliexdev/openScale) | Kotlin | GPL-3.0 | [v3.1.4](https://github.com/oliexdev/openScale/releases/tag/v3.1.4) | 2730 | none |
-| [Endurain](https://github.com/endurain-project/endurain) | Python | AGPL-3.0 | [v0.21.2](https://github.com/endurain-project/endurain/releases/tag/v0.21.2) signed | 2458 | Strava (partial) |
-| [Workout Tracker](https://github.com/jovandeginste/workout-tracker) | Go | Other | [v2.12.2](https://github.com/jovandeginste/workout-tracker/releases/tag/v2.12.2) signed | 1256 | Strava (partial) |
+| [Workout.cool](https://github.com/Snouzy/workout-cool) | TypeScript | MIT | [v1.3.3](https://github.com/Snouzy/workout-cool/releases/tag/v1.3.3) signed | 8753 | Hevy (partial) |
+| [wger](https://github.com/wger-project/wger) | Python | AGPL-3.0 | [2.7](https://github.com/wger-project/wger/releases/tag/2.7) | 7421 | Hevy (partial), MyFitnessPal (partial) |
+| [SparkyFitness](https://github.com/CodeWithCJ/SparkyFitness) | TypeScript | Other | [v1.13.2](https://github.com/CodeWithCJ/SparkyFitness/releases/tag/v1.13.2) signed | 7314 | MyFitnessPal (full) |
+| [OpenNutriTracker](https://github.com/simonoppowa/OpenNutriTracker) | Dart | GPL-3.0 | [v2.7.0](https://github.com/simonoppowa/OpenNutriTracker/releases/tag/v2.7.0) signed | 3242 | MyFitnessPal (partial) |
+| [openScale](https://github.com/oliexdev/openScale) | Kotlin | GPL-3.0 | [v3.1.4](https://github.com/oliexdev/openScale/releases/tag/v3.1.4) | 2742 | none |
+| [Endurain](https://github.com/endurain-project/endurain) | Python | AGPL-3.0 | [v0.22.2](https://github.com/endurain-project/endurain/releases/tag/v0.22.2) signed | 2461 | Strava (partial) |
+| [Workout Tracker](https://github.com/jovandeginste/workout-tracker) | Go | Other | [v3.0.1](https://github.com/jovandeginste/workout-tracker/releases/tag/v3.0.1) signed | 1256 | Strava (partial) |
 | [FitTrackee](https://github.com/SamR1/FitTrackee) | Python | AGPL-3.0 | [v1.4.0](https://github.com/SamR1/FitTrackee/releases/tag/v1.4.0) | 1182 | Strava (partial) |
-| [Liftosaur](https://github.com/astashov/liftosaur) | TypeScript | AGPL-3.0 | none | 811 | Hevy (partial) |
+| [Liftosaur](https://github.com/astashov/liftosaur) | TypeScript | AGPL-3.0 | none | 814 | Hevy (partial) |
 
 [All categories](../README.md#catalog)

@@ -4,19 +4,19 @@ Version and apply database schema changes.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [migrate](https://github.com/golang-migrate/migrate) | Go | Other | [v4.20.1](https://github.com/golang-migrate/migrate/releases/tag/v4.20.1) signed | 19252 | Flyway (partial) |
-| [Bytebase](https://github.com/bytebase/bytebase) | TypeScript | Other | [3.25.1](https://github.com/bytebase/bytebase/releases/tag/3.25.1) signed | 14786 | Flyway (partial) |
-| [gh-ost](https://github.com/github/gh-ost) | Go | MIT | [v1.1.11](https://github.com/github/gh-ost/releases/tag/v1.1.11) signed | 13679 | none |
-| [goose](https://github.com/pressly/goose) | Go | Other | [v3.30.2](https://github.com/pressly/goose/releases/tag/v3.30.2) signed | 11935 | migrate (full) |
-| [Flyway](https://github.com/flyway/flyway) | Java | Apache-2.0 | [flyway-13.14.0](https://github.com/flyway/flyway/releases/tag/flyway-13.14.0) | 10250 | Liquibase (full) |
-| [Atlas](https://github.com/ariga/atlas) | Go | Apache-2.0 | [v1.4.0](https://github.com/ariga/atlas/releases/tag/v1.4.0) signed | 8872 | Liquibase (full), Flyway (full) |
-| [dbmate](https://github.com/amacneil/dbmate) | Go | MIT | [v2.39.0](https://github.com/amacneil/dbmate/releases/tag/v2.39.0) signed | 7597 | Flyway (full), Liquibase (partial) |
-| [Archery](https://github.com/hhyo/Archery) | Python | Apache-2.0 | [v1.14.0](https://github.com/hhyo/Archery/releases/tag/v1.14.0) | 7111 | Bytebase (partial) |
-| [pgroll](https://github.com/xataio/pgroll) | Go | Apache-2.0 | [v0.16.3](https://github.com/xataio/pgroll/releases/tag/v0.16.3) | 6643 | Flyway (partial) |
-| [Liquibase](https://github.com/liquibase/liquibase) | Java | Other | [v5.0.5](https://github.com/liquibase/liquibase/releases/tag/v5.0.5) signed | 5657 | Flyway (full) |
-| [Alembic](https://github.com/sqlalchemy/alembic) | Python | MIT | [rel_1_20_1](https://github.com/sqlalchemy/alembic/releases/tag/rel_1_20_1) | 4504 | Flyway (partial) |
-| [sqldef](https://github.com/sqldef/sqldef) | Go | Other | [v3.11.31](https://github.com/sqldef/sqldef/releases/tag/v3.11.31) signed | 3202 | Atlas (partial) |
-| [Sqitch](https://github.com/sqitchers/sqitch) | Perl | MIT | [v1.6.1](https://github.com/sqitchers/sqitch/releases/tag/v1.6.1) signed | 3179 | Liquibase (full) |
+| [migrate](https://github.com/golang-migrate/migrate) | Go | Other | [v4.20.1](https://github.com/golang-migrate/migrate/releases/tag/v4.20.1) signed | 19170 | Flyway (partial) |
+| [Bytebase](https://github.com/bytebase/bytebase) | TypeScript | Other | [3.25.1](https://github.com/bytebase/bytebase/releases/tag/3.25.1) signed | 14792 | Flyway (partial) |
+| [gh-ost](https://github.com/github/gh-ost) | Go | MIT | [v1.1.11](https://github.com/github/gh-ost/releases/tag/v1.1.11) signed | 13685 | none |
+| [goose](https://github.com/pressly/goose) | Go | Other | [v3.30.2](https://github.com/pressly/goose/releases/tag/v3.30.2) signed | 11874 | migrate (full) |
+| [Flyway](https://github.com/flyway/flyway) | Java | Apache-2.0 | [flyway-13.15.0](https://github.com/flyway/flyway/releases/tag/flyway-13.15.0) | 10256 | Liquibase (full) |
+| [Atlas](https://github.com/ariga/atlas) | Go | Apache-2.0 | [v1.4.0](https://github.com/ariga/atlas/releases/tag/v1.4.0) signed | 8877 | Liquibase (full), Flyway (full) |
+| [dbmate](https://github.com/amacneil/dbmate) | Go | MIT | [v2.39.0](https://github.com/amacneil/dbmate/releases/tag/v2.39.0) signed | 7598 | Flyway (full), Liquibase (partial) |
+| [Archery](https://github.com/hhyo/Archery) | Python | Apache-2.0 | [v1.14.0](https://github.com/hhyo/Archery/releases/tag/v1.14.0) | 7116 | Bytebase (partial) |
+| [pgroll](https://github.com/xataio/pgroll) | Go | Apache-2.0 | [v0.16.3](https://github.com/xataio/pgroll/releases/tag/v0.16.3) | 6642 | Flyway (partial) |
+| [Liquibase](https://github.com/liquibase/liquibase) | Java | Other | [v5.0.5](https://github.com/liquibase/liquibase/releases/tag/v5.0.5) signed | 5660 | Flyway (full) |
+| [Alembic](https://github.com/sqlalchemy/alembic) | Python | MIT | [rel_1_20_1](https://github.com/sqlalchemy/alembic/releases/tag/rel_1_20_1) | 4511 | Flyway (partial) |
+| [sqldef](https://github.com/sqldef/sqldef) | Go | Other | [v3.11.31](https://github.com/sqldef/sqldef/releases/tag/v3.11.31) signed | 3207 | Atlas (partial) |
+| [Sqitch](https://github.com/sqitchers/sqitch) | Perl | MIT | [v1.6.1](https://github.com/sqitchers/sqitch/releases/tag/v1.6.1) signed | 3180 | Liquibase (full) |
 | [Refinery](https://github.com/rust-db/refinery) | Rust | MIT | [v0.10.0](https://github.com/rust-db/refinery/releases/tag/v0.10.0) | 1723 | Flyway (partial) |
 | [Skeema](https://github.com/skeema/skeema) | Go | Apache-2.0 | [v1.14.2](https://github.com/skeema/skeema/releases/tag/v1.14.2) | 1384 | Atlas (partial) |
 
