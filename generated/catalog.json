@@ -151652,7 +151652,7 @@
     {
       "slug": "kilobat-cli",
       "name": "Kilobat CLI",
-      "repository": "https://github.com/seifip/kilobat-cli",
+      "repository": "https://github.com/72-Hands/kilobat-cli",
       "category": "system-monitor",
       "replaces": [
         {
@@ -151664,7 +151664,7 @@
       "affiliation": null,
       "path": null,
       "addedAt": "2026-11-28T20:04:27.000Z",
-      "editedAt": "2026-11-28T20:04:27.000Z",
+      "editedAt": "2026-12-17T09:20:50.000Z",
       "factsChangedAt": null,
       "repo": {
         "fullName": "72-Hands/kilobat-cli",
@@ -151692,7 +151692,7 @@
         "fork": false,
         "private": false,
         "createdAt": "2026-10-27T22:53:53Z",
-        "pushedAt": "2026-12-15T18:18:27Z",
+        "pushedAt": "2026-12-17T09:01:12Z",
         "defaultBranch": "main"
       },
       "trend": {
@@ -151755,9 +151755,7 @@
       "platforms": [],
       "maintainerVerified": false,
       "verifiedAt": null,
-      "flags": [
-        "moved"
-      ],
+      "flags": [],
       "terms": "open",
       "capabilities": {},
       "deploy": []
