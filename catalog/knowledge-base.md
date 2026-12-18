@@ -4,23 +4,23 @@ Shared pages and documentation for teams, edited in the browser.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [AFFiNE](https://github.com/toeverything/AFFiNE) | TypeScript | Other | [v0.27.4](https://github.com/toeverything/AFFiNE/releases/tag/v0.27.4) | 83017 | Notion (full), Miro (partial), OneNote (partial) |
-| [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | Dart | AGPL-3.0 | [0.15.3](https://github.com/AppFlowy-IO/AppFlowy/releases/tag/0.15.3) signed | 80579 | Notion (full) |
-| [Outline](https://github.com/outline/outline) | TypeScript | Other | [v1.13.0](https://github.com/outline/outline/releases/tag/v1.13.0) signed | 41598 | Notion (partial), Confluence (full), HackMD (partial) |
-| [Wiki.js](https://github.com/requarks/wiki) | TypeScript | AGPL-3.0 | [3.10.1](https://github.com/requarks/wiki/releases/tag/3.10.1) signed | 29508 | Confluence (full) |
-| [Docmost](https://github.com/docmost/docmost) | TypeScript | AGPL-3.0 | [v0.98.1](https://github.com/docmost/docmost/releases/tag/v0.98.1) signed | 22678 | Confluence (full), Notion (partial) |
-| [BookStack](https://github.com/BookStackApp/BookStack) | PHP | MIT | [v26.12.1](https://github.com/BookStackApp/BookStack/releases/tag/v26.12.1) signed | 19177 | Confluence (full), Notion (partial) |
-| [La Suite Docs](https://github.com/suitenumerique/docs) | TypeScript | MIT | [v6.1.1](https://github.com/suitenumerique/docs/releases/tag/v6.1.1) signed | 17043 | Notion (partial), Confluence (partial) |
-| [TiddlyWiki](https://github.com/TiddlyWiki/TiddlyWiki5) | JavaScript | Other | [v5.4.1](https://github.com/TiddlyWiki/TiddlyWiki5/releases/tag/v5.4.1) | 8723 | Notion (partial) |
-| [HedgeDoc](https://github.com/hedgedoc/hedgedoc) | TypeScript | AGPL-3.0 | [1.12.3](https://github.com/hedgedoc/hedgedoc/releases/tag/1.12.3) signed | 7627 | HackMD (full) |
-| [SilverBullet](https://github.com/silverbulletmd/silverbullet) | TypeScript | MIT | [3.0.1](https://github.com/silverbulletmd/silverbullet/releases/tag/3.0.1) | 6812 | Notion (partial), Obsidian (partial) |
-| [MediaWiki](https://github.com/wikimedia/mediawiki) | PHP | Other | [1.47.1](https://github.com/wikimedia/mediawiki/releases/tag/1.47.1) signed | 5260 | Confluence (partial) |
-| [DokuWiki](https://github.com/dokuwiki/dokuwiki) | PHP | GPL-2.0 | [release-2026-07-14d](https://github.com/dokuwiki/dokuwiki/releases/tag/release-2026-07-14d) | 4764 | Confluence (partial) |
+| [AFFiNE](https://github.com/toeverything/AFFiNE) | TypeScript | Other | [v0.27.4](https://github.com/toeverything/AFFiNE/releases/tag/v0.27.4) | 83057 | Notion (full), Miro (partial), OneNote (partial) |
+| [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | Dart | AGPL-3.0 | [0.15.3](https://github.com/AppFlowy-IO/AppFlowy/releases/tag/0.15.3) signed | 80610 | Notion (full) |
+| [Outline](https://github.com/outline/outline) | TypeScript | Other | [v1.13.0](https://github.com/outline/outline/releases/tag/v1.13.0) signed | 41604 | Notion (partial), Confluence (full), HackMD (partial) |
+| [Wiki.js](https://github.com/requarks/wiki) | TypeScript | AGPL-3.0 | [3.10.1](https://github.com/requarks/wiki/releases/tag/3.10.1) signed | 29510 | Confluence (full) |
+| [Docmost](https://github.com/docmost/docmost) | TypeScript | AGPL-3.0 | [v0.98.1](https://github.com/docmost/docmost/releases/tag/v0.98.1) signed | 22683 | Confluence (full), Notion (partial) |
+| [BookStack](https://github.com/BookStackApp/BookStack) | PHP | MIT | [v26.12.1](https://github.com/BookStackApp/BookStack/releases/tag/v26.12.1) signed | 19176 | Confluence (full), Notion (partial) |
+| [La Suite Docs](https://github.com/suitenumerique/docs) | TypeScript | MIT | [v6.2.0](https://github.com/suitenumerique/docs/releases/tag/v6.2.0) signed | 17043 | Notion (partial), Confluence (partial) |
+| [TiddlyWiki](https://github.com/TiddlyWiki/TiddlyWiki5) | JavaScript | Other | [v5.4.1](https://github.com/TiddlyWiki/TiddlyWiki5/releases/tag/v5.4.1) | 8724 | Notion (partial) |
+| [HedgeDoc](https://github.com/hedgedoc/hedgedoc) | TypeScript | AGPL-3.0 | [1.12.3](https://github.com/hedgedoc/hedgedoc/releases/tag/1.12.3) signed | 7628 | HackMD (full) |
+| [SilverBullet](https://github.com/silverbulletmd/silverbullet) | TypeScript | MIT | [3.0.1](https://github.com/silverbulletmd/silverbullet/releases/tag/3.0.1) | 6821 | Notion (partial), Obsidian (partial) |
+| [MediaWiki](https://github.com/wikimedia/mediawiki) | PHP | Other | [1.47.1](https://github.com/wikimedia/mediawiki/releases/tag/1.47.1) signed | 5264 | Confluence (partial) |
+| [DokuWiki](https://github.com/dokuwiki/dokuwiki) | PHP | GPL-2.0 | [release-2026-07-14d](https://github.com/dokuwiki/dokuwiki/releases/tag/release-2026-07-14d) | 4765 | Confluence (partial) |
 | [Documize](https://github.com/documize/community) | JavaScript | AGPL-3.0 | [v5.14.0](https://github.com/documize/community/releases/tag/v5.14.0) | 2420 | Confluence (full) |
-| [Perlite](https://github.com/secure-77/Perlite) | CSS | MIT | [1.6.4](https://github.com/secure-77/Perlite/releases/tag/1.6.4) | 2004 | Obsidian Publish (partial) |
-| [An Otter Wiki](https://github.com/redimp/otterwiki) | Python | MIT | [v2.28.1](https://github.com/redimp/otterwiki/releases/tag/v2.28.1) | 1601 | Confluence (partial) |
-| [XWiki](https://github.com/xwiki/xwiki-platform) | Java | LGPL-2.1 | [xwiki-platform-16.10.20](https://github.com/xwiki/xwiki-platform/releases/tag/xwiki-platform-16.10.20) signed | 1354 | Confluence (full), Notion (partial) |
-| [wikmd](https://github.com/Linbreux/wikmd) | Python | MIT | [v1.10.7](https://github.com/Linbreux/wikmd/releases/tag/v1.10.7) signed | 423 | Confluence (partial) |
-| [Nextcloud Collectives](https://github.com/nextcloud/collectives) | JavaScript | AGPL-3.0 | [v4.8.0](https://github.com/nextcloud/collectives/releases/tag/v4.8.0) signed | 206 | Confluence (partial), Notion (partial) |
+| [Perlite](https://github.com/secure-77/Perlite) | CSS | MIT | [1.6.4](https://github.com/secure-77/Perlite/releases/tag/1.6.4) | 2005 | Obsidian Publish (partial) |
+| [An Otter Wiki](https://github.com/redimp/otterwiki) | Python | MIT | [v2.28.1](https://github.com/redimp/otterwiki/releases/tag/v2.28.1) | 1602 | Confluence (partial) |
+| [XWiki](https://github.com/xwiki/xwiki-platform) | Java | LGPL-2.1 | [xwiki-platform-17.10.16](https://github.com/xwiki/xwiki-platform/releases/tag/xwiki-platform-17.10.16) | 1355 | Confluence (full), Notion (partial) |
+| [wikmd](https://github.com/Linbreux/wikmd) | Python | MIT | [v1.10.7](https://github.com/Linbreux/wikmd/releases/tag/v1.10.7) signed | 422 | Confluence (partial) |
+| [Nextcloud Collectives](https://github.com/nextcloud/collectives) | JavaScript | AGPL-3.0 | [v4.9.0](https://github.com/nextcloud/collectives/releases/tag/v4.9.0) signed | 207 | Confluence (partial), Notion (partial) |
 
 [All categories](../README.md#catalog)

@@ -4,10 +4,10 @@ Check Python type annotations before the code runs.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [mypy](https://github.com/python/mypy) | Python | Other | [v2.5.0](https://github.com/python/mypy/releases/tag/v2.5.0) | 20768 | Pyright (full) |
-| [ty](https://github.com/astral-sh/ty) | Python | MIT | [1.4.0](https://github.com/astral-sh/ty/releases/tag/1.4.0) signed | 20687 | mypy (full) |
-| [Pyright](https://github.com/microsoft/pyright) | Python | Other | [1.1.414](https://github.com/microsoft/pyright/releases/tag/1.1.414) | 15783 | mypy (full) |
-| [Pyrefly](https://github.com/pyrefly-org/pyrefly) | Rust | MIT | [1.5.3](https://github.com/pyrefly-org/pyrefly/releases/tag/1.5.3) | 7301 | mypy (full), Pyright (full) |
-| [basedpyright](https://github.com/DetachHead/basedpyright) | TypeScript | Other | [v1.40.2](https://github.com/DetachHead/basedpyright/releases/tag/v1.40.2) | 3677 | Pyright (full) |
+| [mypy](https://github.com/python/mypy) | Python | Other | [v2.5.0](https://github.com/python/mypy/releases/tag/v2.5.0) | 20770 | Pyright (full) |
+| [ty](https://github.com/astral-sh/ty) | Python | MIT | [1.5.0](https://github.com/astral-sh/ty/releases/tag/1.5.0) signed | 20694 | mypy (full) |
+| [Pyright](https://github.com/microsoft/pyright) | Python | Other | [1.1.414](https://github.com/microsoft/pyright/releases/tag/1.1.414) | 15784 | mypy (full) |
+| [Pyrefly](https://github.com/pyrefly-org/pyrefly) | Rust | MIT | [1.5.3](https://github.com/pyrefly-org/pyrefly/releases/tag/1.5.3) | 7300 | mypy (full), Pyright (full) |
+| [basedpyright](https://github.com/DetachHead/basedpyright) | TypeScript | Other | [v1.40.2](https://github.com/DetachHead/basedpyright/releases/tag/v1.40.2) | 3678 | Pyright (full) |
 
 [All categories](../README.md#catalog)
