@@ -4,10 +4,10 @@ Prompt language models from a terminal and pipe their answers into other command
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Fabric](https://github.com/danielmiessler/Fabric) | Go | MIT | [v1.4.612](https://github.com/danielmiessler/Fabric/releases/tag/v1.4.612) | 44965 | ChatGPT (partial) |
-| [LLM](https://github.com/simonw/llm) | Python | Apache-2.0 | [0.38](https://github.com/simonw/llm/releases/tag/0.38) | 12962 | ChatGPT (partial) |
-| [ShellGPT](https://github.com/TheR1D/shell_gpt) | Python | MIT | [1.5.1](https://github.com/TheR1D/shell_gpt/releases/tag/1.5.1) signed | 12345 | ChatGPT (partial) |
-| [tgpt](https://github.com/aandrew-me/tgpt) | Go | GPL-3.0 | [v2.17.0](https://github.com/aandrew-me/tgpt/releases/tag/v2.17.0) | 3313 | ChatGPT (partial) |
-| [oterm](https://github.com/ggozad/oterm) | Python | MIT | [0.26.1](https://github.com/ggozad/oterm/releases/tag/0.26.1) signed | 2450 | ChatGPT (partial) |
+| [Fabric](https://github.com/danielmiessler/Fabric) | Go | MIT | [v1.4.619](https://github.com/danielmiessler/Fabric/releases/tag/v1.4.619) | 44972 | ChatGPT (partial) |
+| [LLM](https://github.com/simonw/llm) | Python | Apache-2.0 | [0.38](https://github.com/simonw/llm/releases/tag/0.38) | 12973 | ChatGPT (partial) |
+| [ShellGPT](https://github.com/TheR1D/shell_gpt) | Python | MIT | [1.5.1](https://github.com/TheR1D/shell_gpt/releases/tag/1.5.1) signed | 12343 | ChatGPT (partial) |
+| [tgpt](https://github.com/aandrew-me/tgpt) | Go | GPL-3.0 | [v2.17.0](https://github.com/aandrew-me/tgpt/releases/tag/v2.17.0) | 3314 | ChatGPT (partial) |
+| [oterm](https://github.com/ggozad/oterm) | Python | MIT | [0.26.1](https://github.com/ggozad/oterm/releases/tag/0.26.1) signed | 2451 | ChatGPT (partial) |
 
 [All categories](../README.md#catalog)

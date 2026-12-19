@@ -4,13 +4,13 @@ Connect apps and APIs with trigger-and-action workflows, and turn operational ru
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [n8n](https://github.com/n8n-io/n8n) | TypeScript | Other | [n8n@3.6.6](https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.6) signed | 214503 | Zapier (full), IFTTT (full), Splunk SOAR (partial) |
-| [Huginn](https://github.com/huginn/huginn) | Ruby | MIT | [v2026.11.30](https://github.com/huginn/huginn/releases/tag/v2026.11.30) | 50805 | Zapier (partial), IFTTT (partial), RSS.app (partial) |
-| [Activepieces](https://github.com/activepieces/activepieces) | TypeScript | Other | [0.95.0](https://github.com/activepieces/activepieces/releases/tag/0.95.0) | 26165 | Zapier (full), n8n (full), IFTTT (full) |
-| [Node-RED](https://github.com/node-red/node-red) | JavaScript | Apache-2.0 | [5.0.11](https://github.com/node-red/node-red/releases/tag/5.0.11) signed | 23984 | Zapier (partial) |
-| [Windmill](https://github.com/windmill-labs/windmill) | Rust | Other | [v1.913.1](https://github.com/windmill-labs/windmill/releases/tag/v1.913.1) signed | 19146 | Zapier (partial), Apache Airflow (partial) |
+| [n8n](https://github.com/n8n-io/n8n) | TypeScript | Other | [n8n@3.6.6](https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.6) signed | 214618 | Zapier (full), IFTTT (full), Splunk SOAR (partial) |
+| [Huginn](https://github.com/huginn/huginn) | Ruby | MIT | [v2026.11.30](https://github.com/huginn/huginn/releases/tag/v2026.11.30) | 50812 | Zapier (partial), IFTTT (partial), RSS.app (partial) |
+| [Activepieces](https://github.com/activepieces/activepieces) | TypeScript | Other | [0.95.0](https://github.com/activepieces/activepieces/releases/tag/0.95.0) | 26179 | Zapier (full), n8n (full), IFTTT (full) |
+| [Node-RED](https://github.com/node-red/node-red) | JavaScript | Apache-2.0 | [5.0.12](https://github.com/node-red/node-red/releases/tag/5.0.12) signed | 23987 | Zapier (partial) |
+| [Windmill](https://github.com/windmill-labs/windmill) | Rust | Other | [v1.915.0](https://github.com/windmill-labs/windmill/releases/tag/v1.915.0) signed | 19154 | Zapier (partial), Apache Airflow (partial) |
 | [Automatisch](https://github.com/automatisch/automatisch) | JavaScript | Other | [v0.15.0](https://github.com/automatisch/automatisch/releases/tag/v0.15.0) | 14046 | Zapier (full) |
-| [StackStorm](https://github.com/StackStorm/st2) | Python | Apache-2.0 | [v3.9.0](https://github.com/StackStorm/st2/releases/tag/v3.9.0) | 6577 | Red Hat Ansible Automation Platform (partial) |
-| [Rundeck](https://github.com/rundeck/rundeck) | Groovy | Apache-2.0 | [v6.4.0](https://github.com/rundeck/rundeck/releases/tag/v6.4.0) | 6398 | Red Hat Ansible Automation Platform (partial) |
+| [StackStorm](https://github.com/StackStorm/st2) | Python | Apache-2.0 | [v3.9.0](https://github.com/StackStorm/st2/releases/tag/v3.9.0) | 6579 | Red Hat Ansible Automation Platform (partial) |
+| [Rundeck](https://github.com/rundeck/rundeck) | Groovy | Apache-2.0 | [v6.4.0](https://github.com/rundeck/rundeck/releases/tag/v6.4.0) | 6399 | Red Hat Ansible Automation Platform (partial) |
 
 [All categories](../README.md#catalog)
