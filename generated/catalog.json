@@ -235840,7 +235840,7 @@
     {
       "slug": "plugnmeet",
       "name": "plugNmeet",
-      "repository": "https://github.com/mynaparrot/plugNmeet-server",
+      "repository": "https://github.com/mynaparrot/plugNmeet",
       "category": "video-conferencing",
       "replaces": [
         {
@@ -235852,7 +235852,7 @@
       "affiliation": null,
       "path": null,
       "addedAt": "2026-10-06T14:48:08.000Z",
-      "editedAt": "2026-10-06T14:48:08.000Z",
+      "editedAt": "2026-12-20T08:45:15.000Z",
       "factsChangedAt": null,
       "repo": {
         "fullName": "mynaparrot/plugNmeet",
@@ -235888,7 +235888,7 @@
       "trend": {
         "stars": 11,
         "exact": true,
-        "since": "2026-11-20T05:17:49.849Z"
+        "since": "2026-11-20T08:45:58.736Z"
       },
       "starHistory": {
         "from": "2026-11-19",
@@ -235945,9 +235945,7 @@
       "platforms": [],
       "maintainerVerified": false,
       "verifiedAt": null,
-      "flags": [
-        "moved"
-      ],
+      "flags": [],
       "terms": "open",
       "capabilities": {},
       "deploy": [

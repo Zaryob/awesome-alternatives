@@ -14,6 +14,6 @@ Video meetings in the browser or an app.
 | [edumeet](https://github.com/edumeet/edumeet) | Shell | MIT | [4.2-20261216-stable](https://github.com/edumeet/edumeet/releases/tag/4.2-20261216-stable) | 1353 | Zoom (partial) |
 | [Element Call](https://github.com/element-hq/element-call) | TypeScript | AGPL-3.0 | [v0.30.2](https://github.com/element-hq/element-call/releases/tag/v0.30.2) signed | 1041 | Zoom (partial) |
 | [Apache OpenMeetings](https://github.com/apache/openmeetings) | Java | Other | [9.2.0](https://github.com/apache/openmeetings/releases/tag/9.2.0) signed | 694 | Zoom (partial) |
-| [plugNmeet](https://github.com/mynaparrot/plugNmeet-server) | Go | MIT | [v2.5.7](https://github.com/mynaparrot/plugNmeet/releases/tag/v2.5.7) signed | 591 | Zoom (full) |
+| [plugNmeet](https://github.com/mynaparrot/plugNmeet) | Go | MIT | [v2.5.7](https://github.com/mynaparrot/plugNmeet/releases/tag/v2.5.7) signed | 591 | Zoom (full) |
 
 [All categories](../README.md#catalog)
