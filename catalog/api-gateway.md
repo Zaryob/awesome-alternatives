@@ -5,7 +5,7 @@ Route, authenticate and rate-limit API traffic in front of services.
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
 | [Kong Gateway](https://github.com/Kong/kong) | Lua | Apache-2.0 | [3.9.5](https://github.com/Kong/kong/releases/tag/3.9.5) signed | 44515 | Apigee (partial) |
-| [Apache APISIX](https://github.com/apache/apisix) | Lua | Apache-2.0 | [3.21.0](https://github.com/apache/apisix/releases/tag/3.21.0) signed | 17453 | Kong Gateway (full) |
+| [Apache APISIX](https://github.com/apache/apisix) | Lua | Apache-2.0 | [3.21.0](https://github.com/apache/apisix/releases/tag/3.21.0) signed | 17452 | Kong Gateway (full) |
 | [Tyk](https://github.com/TykTechnologies/tyk) | Go | Other | [v5.13.9](https://github.com/TykTechnologies/tyk/releases/tag/v5.13.9) signed | 10912 | Kong Gateway (full) |
 | [Higress](https://github.com/higress-group/higress) | Go | Apache-2.0 | [v2.2.8](https://github.com/higress-group/higress/releases/tag/v2.2.8) | 10000 | Kong Gateway (partial) |
 | [Apache ShenYu](https://github.com/apache/shenyu) | Java | Apache-2.0 | [v2.7.2](https://github.com/apache/shenyu/releases/tag/v2.7.2) | 8966 | Kong Gateway (partial) |

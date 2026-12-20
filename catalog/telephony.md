@@ -4,7 +4,7 @@ Run voice calls, SIP trunks and SMS sending on your own servers behind an API.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Fonoster](https://github.com/fonoster/fonoster) | TypeScript | MIT | [v0.72.0](https://github.com/fonoster/fonoster/releases/tag/v0.72.0) | 8191 | Twilio (partial) |
+| [Fonoster](https://github.com/fonoster/fonoster) | TypeScript | MIT | [v0.72.0](https://github.com/fonoster/fonoster/releases/tag/v0.72.0) | 8192 | Twilio (partial) |
 | [SMS Gateway for Android](https://github.com/capcom6/android-sms-gateway) | Kotlin | Apache-2.0 | [v1.80.1](https://github.com/capcom6/android-sms-gateway/releases/tag/v1.80.1) | 6138 | Twilio (partial) |
 | [FreeSWITCH](https://github.com/signalwire/freeswitch) | C | Other | [v1.11.5](https://github.com/signalwire/freeswitch/releases/tag/v1.11.5) | 5383 | Twilio (partial) |
 | [Asterisk](https://github.com/asterisk/asterisk) | C | Other | [certified-22.8-cert6](https://github.com/asterisk/asterisk/releases/tag/certified-22.8-cert6) | 3772 | Twilio (partial) |

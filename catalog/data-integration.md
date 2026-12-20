@@ -4,7 +4,7 @@ Extract data from applications and databases and load it into a warehouse.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Canal](https://github.com/alibaba/canal) | Java | Apache-2.0 | [canal-1.1.8](https://github.com/alibaba/canal/releases/tag/canal-1.1.8) | 29747 | Debezium (partial) |
+| [Canal](https://github.com/alibaba/canal) | Java | Apache-2.0 | [canal-1.1.8](https://github.com/alibaba/canal/releases/tag/canal-1.1.8) | 29746 | Debezium (partial) |
 | [Airbyte](https://github.com/airbytehq/airbyte) | Python | Other | [v2.0.0](https://github.com/airbytehq/airbyte/releases/tag/v2.0.0) signed | 22549 | Fivetran (full), Informatica (partial) |
 | [DataX](https://github.com/alibaba/DataX) | Java | Other | [v3.0.8-20261218](https://github.com/alibaba/DataX/releases/tag/v3.0.8-20261218) signed | 17425 | Fivetran (partial) |
 | [Debezium](https://github.com/debezium/debezium) | Java | Apache-2.0 | [v3.8.0.Final](https://github.com/debezium/debezium/releases/tag/v3.8.0.Final) | 13441 | Fivetran (partial) |

@@ -4,8 +4,8 @@ Generate images from text prompts with diffusion models running on your own hard
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | Python | GPL-3.0 | [v0.49.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0) | 152097 | Midjourney (partial) |
-| [InvokeAI](https://github.com/invoke-ai/InvokeAI) | TypeScript | Apache-2.0 | [v7.0.1](https://github.com/invoke-ai/InvokeAI/releases/tag/v7.0.1) | 29392 | Midjourney (partial) |
+| [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | Python | GPL-3.0 | [v0.49.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0) | 152125 | Midjourney (partial) |
+| [InvokeAI](https://github.com/invoke-ai/InvokeAI) | TypeScript | Apache-2.0 | [v7.0.1](https://github.com/invoke-ai/InvokeAI/releases/tag/v7.0.1) | 29393 | Midjourney (partial) |
 | [Krita AI Diffusion](https://github.com/Acly/krita-ai-diffusion) | Python | GPL-3.0 | [v2.0.1](https://github.com/Acly/krita-ai-diffusion/releases/tag/v2.0.1) signed | 11065 | Midjourney (partial) |
 | [Easy Diffusion](https://github.com/easydiffusion/easydiffusion) | JavaScript | Other | [v3.0.16](https://github.com/easydiffusion/easydiffusion/releases/tag/v3.0.16) | 10486 | Midjourney (partial) |
 | [Stability Matrix](https://github.com/LykosAI/StabilityMatrix) | C# | AGPL-3.0 | [v2.17.0](https://github.com/LykosAI/StabilityMatrix/releases/tag/v2.17.0) signed | 9159 | Midjourney (partial) |

@@ -4,11 +4,11 @@ Follow sites through RSS and Atom feeds, and produce feeds for sites and account
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [RSSHub](https://github.com/DIYgod/RSSHub) | TypeScript | AGPL-3.0 | [v2026.12.20-8898.gc87f8c4](https://github.com/DIYgod/RSSHub/releases/tag/v2026.12.20-8898.gc87f8c4) signed | 47731 | RSS.app (full) |
-| [Folo](https://github.com/RSSNext/Folo) | TypeScript | AGPL-3.0 | [desktop/v1.19.0](https://github.com/RSSNext/Folo/releases/tag/desktop/v1.19.0) signed | 39524 | Feedly (full), Inoreader (full) |
+| [RSSHub](https://github.com/DIYgod/RSSHub) | TypeScript | AGPL-3.0 | [v2026.12.20-8898.gc87f8c4](https://github.com/DIYgod/RSSHub/releases/tag/v2026.12.20-8898.gc87f8c4) signed | 47730 | RSS.app (full) |
+| [Folo](https://github.com/RSSNext/Folo) | TypeScript | AGPL-3.0 | [desktop/v1.19.0](https://github.com/RSSNext/Folo/releases/tag/desktop/v1.19.0) signed | 39523 | Feedly (full), Inoreader (full) |
 | [FreshRSS](https://github.com/FreshRSS/FreshRSS) | PHP | AGPL-3.0 | [1.31.0](https://github.com/FreshRSS/FreshRSS/releases/tag/1.31.0) signed | 16818 | Feedly (full), Inoreader (full) |
 | [NetNewsWire](https://github.com/Ranchero-Software/NetNewsWire) | Swift | MIT | [iOS-7.4-7252](https://github.com/Ranchero-Software/NetNewsWire/releases/tag/iOS-7.4-7252) | 10626 | Feedly (partial) |
-| [Miniflux](https://github.com/miniflux/v2) | Go | Apache-2.0 | [2.3.6](https://github.com/miniflux/v2/releases/tag/2.3.6) | 10050 | Feedly (full), Inoreader (partial) |
+| [Miniflux](https://github.com/miniflux/v2) | Go | Apache-2.0 | [2.3.6](https://github.com/miniflux/v2/releases/tag/2.3.6) | 10051 | Feedly (full), Inoreader (partial) |
 | [Fluent Reader](https://github.com/yang991178/fluent-reader) | TypeScript | BSD-3-Clause | [v1.3.2](https://github.com/yang991178/fluent-reader/releases/tag/v1.3.2) | 9840 | Feedly (partial) |
 | [RSS-Bridge](https://github.com/RSS-Bridge/rss-bridge) | PHP | Unlicense | [2026-12-19](https://github.com/RSS-Bridge/rss-bridge/releases/tag/2026-12-19) signed | 9414 | RSS.app (partial) |
 | [Read You](https://github.com/ReadYouApp/ReadYou) | Kotlin | GPL-3.0 | [0.16.2](https://github.com/ReadYouApp/ReadYou/releases/tag/0.16.2) signed | 7802 | Feedly (partial) |
@@ -22,6 +22,6 @@ Follow sites through RSS and Atom feeds, and produce feeds for sites and account
 | [selfoss](https://github.com/fossar/selfoss) | HTML | GPL-3.0 | [2.19](https://github.com/fossar/selfoss/releases/tag/2.19) signed | 2483 | Feedly (full) |
 | [Fusion](https://github.com/0x2E/fusion) | Go | MIT | [v1.3.2](https://github.com/0x2E/fusion/releases/tag/v1.3.2) signed | 2473 | Feedly (full) |
 | [Capy Reader](https://github.com/jocmp/capyreader) | Kotlin | GPL-3.0 | [2026.12.1219](https://github.com/jocmp/capyreader/releases/tag/2026.12.1219) | 1524 | Feedly (partial) |
-| [Tiny Tiny RSS](https://github.com/tt-rss/tt-rss) | PHP | GPL-3.0 | none | 909 | Feedly (full), Inoreader (partial) |
+| [Tiny Tiny RSS](https://github.com/tt-rss/tt-rss) | PHP | GPL-3.0 | none | 910 | Feedly (full), Inoreader (partial) |
 
 [All categories](../README.md#catalog)

@@ -8,7 +8,7 @@ Generate traffic to measure how a service holds up.
 | [Locust](https://github.com/locustio/locust) | Python | MIT | [2.48.0](https://github.com/locustio/locust/releases/tag/2.48.0) signed | 28365 | Apache JMeter (full), Gatling (full) |
 | [Vegeta](https://github.com/tsenart/vegeta) | Go | MIT | [v12.13.0](https://github.com/tsenart/vegeta/releases/tag/v12.13.0) | 25275 | Apache JMeter (partial) |
 | [oha](https://github.com/hatoo/oha) | Rust | MIT | [v1.17.0](https://github.com/hatoo/oha/releases/tag/v1.17.0) signed | 10819 | Vegeta (partial) |
-| [Apache JMeter](https://github.com/apache/jmeter) | Java | Apache-2.0 | [rel/v5.6.3](https://github.com/apache/jmeter/releases/tag/rel/v5.6.3) | 9631 | none |
+| [Apache JMeter](https://github.com/apache/jmeter) | Java | Apache-2.0 | [rel/v5.6.3](https://github.com/apache/jmeter/releases/tag/rel/v5.6.3) | 9633 | none |
 | [Artillery](https://github.com/artilleryio/artillery) | TypeScript | MPL-2.0 | [artillery-2.0.34](https://github.com/artilleryio/artillery/releases/tag/artillery-2.0.34) signed | 9137 | Apache JMeter (full), Gatling (full) |
 | [autocannon](https://github.com/mcollina/autocannon) | JavaScript | MIT | [v8.0.0](https://github.com/mcollina/autocannon/releases/tag/v8.0.0) | 8558 | Vegeta (partial) |
 | [Gatling](https://github.com/gatling/gatling) | Scala | Apache-2.0 | [v3.17.0](https://github.com/gatling/gatling/releases/tag/v3.17.0) | 6975 | Apache JMeter (full) |

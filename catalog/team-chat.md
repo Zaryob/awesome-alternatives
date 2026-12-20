@@ -4,12 +4,12 @@ Self-hosted messaging for teams.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) | TypeScript | Other | [9.1.1](https://github.com/RocketChat/Rocket.Chat/releases/tag/9.1.1) | 46680 | Mattermost (full), Slack (full), Microsoft Teams (partial) |
-| [Mattermost](https://github.com/mattermost/mattermost) | TypeScript | Other | [v12.2.1](https://github.com/mattermost/mattermost/releases/tag/v12.2.1) signed | 39884 | Slack (full), Microsoft Teams (partial) |
+| [Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) | TypeScript | Other | [9.1.1](https://github.com/RocketChat/Rocket.Chat/releases/tag/9.1.1) | 46683 | Mattermost (full), Slack (full), Microsoft Teams (partial) |
+| [Mattermost](https://github.com/mattermost/mattermost) | TypeScript | Other | [v12.2.1](https://github.com/mattermost/mattermost/releases/tag/v12.2.1) signed | 39885 | Slack (full), Microsoft Teams (partial) |
 | [Zulip](https://github.com/zulip/zulip) | Python | Apache-2.0 | [13.5](https://github.com/zulip/zulip/releases/tag/13.5) | 26471 | Mattermost (full), Slack (full) |
-| [Tinode](https://github.com/tinode/chat) | Go | GPL-3.0 | [v0.25.5](https://github.com/tinode/chat/releases/tag/v0.25.5) signed | 13609 | WhatsApp (partial) |
-| [Fluxer](https://github.com/fluxerapp/fluxer) | TypeScript | AGPL-3.0 | [fluxer-release@2026.1220.24258](https://github.com/fluxerapp/fluxer/releases/tag/fluxer-release%402026.1220.24258) signed | 11785 | Discord (full) |
-| [Mumble](https://github.com/mumble-voip/mumble) | C++ | Other | [v1.5.939](https://github.com/mumble-voip/mumble/releases/tag/v1.5.939) | 8485 | Discord (partial) |
+| [Tinode](https://github.com/tinode/chat) | Go | GPL-3.0 | [v0.25.5](https://github.com/tinode/chat/releases/tag/v0.25.5) signed | 13608 | WhatsApp (partial) |
+| [Fluxer](https://github.com/fluxerapp/fluxer) | TypeScript | AGPL-3.0 | [fluxer-release@2026.1220.24258](https://github.com/fluxerapp/fluxer/releases/tag/fluxer-release%402026.1220.24258) signed | 11786 | Discord (full) |
+| [Mumble](https://github.com/mumble-voip/mumble) | C++ | Other | [v1.5.939](https://github.com/mumble-voip/mumble/releases/tag/v1.5.939) | 8486 | Discord (partial) |
 | [ejabberd](https://github.com/processone/ejabberd) | Erlang | Other | [26.09](https://github.com/processone/ejabberd/releases/tag/26.09) | 6765 | Slack (partial) |
 | [Synapse](https://github.com/element-hq/synapse) | Python | AGPL-3.0 | [v1.167.1](https://github.com/element-hq/synapse/releases/tag/v1.167.1) signed | 4892 | Slack (partial), Microsoft Teams (partial), Discord (partial) |
 | [Campfire](https://github.com/basecamp/once-campfire) | Ruby | MIT | [v1.10.0](https://github.com/basecamp/once-campfire/releases/tag/v1.10.0) signed | 4874 | Slack (partial) |

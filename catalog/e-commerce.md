@@ -4,7 +4,7 @@ Run an online store, from catalogue to checkout, or ring up in-store sales and p
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Medusa](https://github.com/medusajs/medusa) | TypeScript | Other | [v2.25.0](https://github.com/medusajs/medusa/releases/tag/v2.25.0) signed | 37780 | Shopify (partial) |
+| [Medusa](https://github.com/medusajs/medusa) | TypeScript | Other | [v2.25.0](https://github.com/medusajs/medusa/releases/tag/v2.25.0) signed | 37782 | Shopify (partial) |
 | [Bagisto](https://github.com/bagisto/bagisto) | PHP | MIT | [v2.5.2](https://github.com/bagisto/bagisto/releases/tag/v2.5.2) signed | 28575 | Shopify (full) |
 | [Saleor](https://github.com/saleor/saleor) | Python | BSD-3-Clause | [3.23.56](https://github.com/saleor/saleor/releases/tag/3.23.56) signed | 23675 | Shopify (partial) |
 | [Spree Commerce](https://github.com/spree/spree) | Ruby | BSD-3-Clause | [v6.1.1](https://github.com/spree/spree/releases/tag/v6.1.1) signed | 15896 | Shopify (full) |
@@ -19,7 +19,7 @@ Run an online store, from catalogue to checkout, or ring up in-store sales and p
 | [OpenCart](https://github.com/opencart/opencart) | PHP | Other | [4.1.0.4](https://github.com/opencart/opencart/releases/tag/4.1.0.4) signed | 8249 | Shopify (partial) |
 | [Django Oscar](https://github.com/django-oscar/django-oscar) | Python | BSD-3-Clause | [4.2.1](https://github.com/django-oscar/django-oscar/releases/tag/4.2.1) signed | 6638 | Shopify (partial) |
 | [Solidus](https://github.com/solidusio/solidus) | Ruby | BSD-3-Clause | [v4.8.3](https://github.com/solidusio/solidus/releases/tag/v4.8.3) signed | 5353 | Shopify (partial) |
-| [Open Source Point of Sale](https://github.com/opensourcepos/opensourcepos) | PHP | Other | [3.4.3](https://github.com/opensourcepos/opensourcepos/releases/tag/3.4.3) | 4558 | Square Point of Sale (partial) |
+| [Open Source Point of Sale](https://github.com/opensourcepos/opensourcepos) | PHP | Other | [3.4.3](https://github.com/opensourcepos/opensourcepos/releases/tag/3.4.3) | 4559 | Square Point of Sale (partial) |
 | [TastyIgniter](https://github.com/tastyigniter/TastyIgniter) | PHP | MIT | [v4.6.3](https://github.com/tastyigniter/TastyIgniter/releases/tag/v4.6.3) signed | 3940 | Square Point of Sale (partial) |
 | [Lunar](https://github.com/lunarphp/lunar) | PHP | MIT | [1.5.0](https://github.com/lunarphp/lunar/releases/tag/1.5.0) signed | 3792 | Shopify (partial) |
 | [Shopware](https://github.com/shopware/shopware) | PHP | MIT | [v6.7.17.1](https://github.com/shopware/shopware/releases/tag/v6.7.17.1) signed | 3491 | Shopify (full) |

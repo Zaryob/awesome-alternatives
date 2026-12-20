@@ -4,7 +4,7 @@ Build forms and surveys and collect the answers.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Formbricks](https://github.com/formbricks/formbricks) | TypeScript | Other | [6.3.1](https://github.com/formbricks/formbricks/releases/tag/6.3.1) signed | 13420 | Typeform (full), Google Forms (full), SurveyMonkey (full), Jotform (partial), Hotjar (partial) |
+| [Formbricks](https://github.com/formbricks/formbricks) | TypeScript | Other | [6.3.1](https://github.com/formbricks/formbricks/releases/tag/6.3.1) signed | 13421 | Typeform (full), Google Forms (full), SurveyMonkey (full), Jotform (partial), Hotjar (partial) |
 | [Typebot](https://github.com/baptisteArno/typebot.io) | TypeScript | Other | [v3.19.1](https://github.com/baptisteArno/typebot.io/releases/tag/v3.19.1) signed | 10768 | Typeform (partial) |
 | [HeyForm](https://github.com/heyform/heyform) | TypeScript | AGPL-3.0 | [v3.0.8](https://github.com/heyform/heyform/releases/tag/v3.0.8) | 9116 | Typeform (full), SurveyMonkey (partial), Jotform (partial) |
 | [OpnForm](https://github.com/OpnForm/OpnForm) | PHP | Other | [v2.8.10](https://github.com/OpnForm/OpnForm/releases/tag/v2.8.10) signed | 4075 | Typeform (full), Google Forms (full) |

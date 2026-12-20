@@ -4,8 +4,8 @@ Publish videos and live streams on your own site for an audience to watch.
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [SRS](https://github.com/ossrs/srs) | C++ | MIT | [v6.0-r4](https://github.com/ossrs/srs/releases/tag/v6.0-r4) signed | 29515 | Wowza Streaming Engine (partial) |
-| [MediaMTX](https://github.com/bluenviron/mediamtx) | Go | MIT | [v1.22.1](https://github.com/bluenviron/mediamtx/releases/tag/v1.22.1) signed | 20968 | Wowza Streaming Engine (partial) |
+| [SRS](https://github.com/ossrs/srs) | C++ | MIT | [v6.0-r4](https://github.com/ossrs/srs/releases/tag/v6.0-r4) signed | 29516 | Wowza Streaming Engine (partial) |
+| [MediaMTX](https://github.com/bluenviron/mediamtx) | Go | MIT | [v1.22.1](https://github.com/bluenviron/mediamtx/releases/tag/v1.22.1) signed | 20969 | Wowza Streaming Engine (partial) |
 | [PeerTube](https://github.com/Chocobozzz/PeerTube) | TypeScript | AGPL-3.0 | [v9.0.1](https://github.com/Chocobozzz/PeerTube/releases/tag/v9.0.1) signed | 15483 | YouTube (full), Vimeo (full), Twitch (partial) |
 | [Owncast](https://github.com/owncast/owncast) | Go | MIT | [v0.3.0](https://github.com/owncast/owncast/releases/tag/v0.3.0) | 11775 | Twitch (partial) |
 | [Restreamer](https://github.com/datarhei/restreamer) | HTML | Apache-2.0 | [v2.12.0](https://github.com/datarhei/restreamer/releases/tag/v2.12.0) | 5265 | Twitch (partial), Wowza Streaming Engine (partial) |
