@@ -4,11 +4,11 @@ Compile, test and package projects from a declared build, for C, C++, the JVM an
 
 | Tool | Language | Licence | Latest | Stars | Replaces |
 |---|---|---|---|---:|---|
-| [Gradle](https://github.com/gradle/gradle) | Groovy | Apache-2.0 | [v9.9.4](https://github.com/gradle/gradle/releases/tag/v9.9.4) signed | 18980 | Apache Maven (full) |
-| [Ninja](https://github.com/ninja-build/ninja) | C++ | Apache-2.0 | [v1.13.2](https://github.com/ninja-build/ninja/releases/tag/v1.13.2) | 13425 | none |
-| [Xmake](https://github.com/xmake-io/xmake) | Lua | Apache-2.0 | [v3.1.3](https://github.com/xmake-io/xmake/releases/tag/v3.1.3) | 12366 | Meson (full) |
+| [Gradle](https://github.com/gradle/gradle) | Groovy | Apache-2.0 | [v9.9.4](https://github.com/gradle/gradle/releases/tag/v9.9.4) signed | 18982 | Apache Maven (full) |
+| [Ninja](https://github.com/ninja-build/ninja) | C++ | Apache-2.0 | [v1.13.2](https://github.com/ninja-build/ninja/releases/tag/v1.13.2) | 13428 | none |
+| [Xmake](https://github.com/xmake-io/xmake) | Lua | Apache-2.0 | [v3.1.3](https://github.com/xmake-io/xmake/releases/tag/v3.1.3) | 12368 | Meson (full) |
 | [CMake](https://github.com/Kitware/CMake) | C | BSD-3-Clause | [v4.5.2](https://github.com/Kitware/CMake/releases/tag/v4.5.2) signed | 8189 | none |
-| [sccache](https://github.com/mozilla/sccache) | Rust | Apache-2.0 | [v0.21.0](https://github.com/mozilla/sccache/releases/tag/v0.21.0) | 8107 | ccache (full) |
+| [sccache](https://github.com/mozilla/sccache) | Rust | Apache-2.0 | [v0.22.0](https://github.com/mozilla/sccache/releases/tag/v0.22.0) | 8115 | ccache (full) |
 | [Meson](https://github.com/mesonbuild/meson) | Python | Apache-2.0 | [1.12.1](https://github.com/mesonbuild/meson/releases/tag/1.12.1) | 6695 | CMake (full) |
 | [Apache Maven](https://github.com/apache/maven) | Java | Apache-2.0 | [maven-3.10.3](https://github.com/apache/maven/releases/tag/maven-3.10.3) | 5398 | Gradle (full) |
 | [sbt](https://github.com/sbt/sbt) | Scala | Apache-2.0 | [v2.1.3](https://github.com/sbt/sbt/releases/tag/v2.1.3) signed | 4962 | Apache Maven (partial) |
